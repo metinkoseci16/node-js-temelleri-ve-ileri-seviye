@@ -8,7 +8,7 @@ let ucret = 99
 // === : hem değeri hem türü karşılaştırır (katı eşitlik)
 // NOT: Burada mantık ters kurulmuş: kart PASİF (false) iken bakiye düşülüyor,
 // kart AKTİF iken "tanımsız kart" deniyor. Doğrusu: if (kart_aktif === true) olmalı.
-// Düzeltilmiş hali aktifpasifiki.js dosyasında.
+// Düzeltilmiş hali 05-else-if-zinciri.js dosyasında.
 if (kart_aktif === false) {
 
     // İç içe (nested) if: dış koşul sağlanırsa bu kontrol yapılır
