@@ -23,13 +23,13 @@ node 01-merhaba.js
 | 07 | [07-dizi-gorev.js](07-dizi-gorev.js) | İki diziyi index ile eşleştirip koşulla kullanma |
 | 08 | [08-nesneler.js](08-nesneler.js) | Nesneler (object): `anahtar: değer`, nokta ile erişim ve güncelleme |
 | 09 | [09-fonksiyonlar.js](09-fonksiyonlar.js) | Fonksiyon tanımlama ve çağırma |
-| 10 | [10-fonksiyonlar-ornek.js](10-fonksiyonlar-ornek.js) | Parametreler: tek ve iki parametreli fonksiyonlar |
+| 10 | [10-fonksiyonlar-ornek-1.js](10-fonksiyonlar-ornek-1.js) | Parametreler: tek ve iki parametreli fonksiyonlar |
 | 11 | [11-fonksiyonlar-ornek-2.js](11-fonksiyonlar-ornek-2.js) | Fonksiyona nesne verme, bakiyeden ücret düşme |
 | 12 | [12-fonksiyonlar-ornek-3.js](12-fonksiyonlar-ornek-3.js) | Nesne ve ücreti birlikte parametre olarak verme |
-| 13 | [13.return.js](13.return.js) | `return` ile sonucu geri verme |
-| 14 | [14.dongu.js](14.dongu.js) | `for` döngüsü, diziyi `length` ile dolaşma |
-| 15 | [15-dongo-ornek2.js](15-dongo-ornek2.js) | Dizi, nesne, fonksiyon ve döngüyü birlikte kullanma |
-| 16 | [16.find.js](16.find.js) | `find()` ile dizide eleman arama |
-| 17 | [17.find-ornkler.js](17.find-ornkler.js) | `find()` ve ok fonksiyonu (`=>`) |
+| 13 | [13-return.js](13-return.js) | `return` ile sonucu geri verme |
+| 14 | [14-dongu.js](14-dongu.js) | `for` döngüsü, diziyi `length` ile dolaşma |
+| 15 | [15-dongu-ornek.js](15-dongu-ornek.js) | Dizi, nesne, fonksiyon ve döngüyü birlikte kullanma |
+| 16 | [16-find.js](16-find.js) | `find()` ile dizide eleman arama |
+| 17 | [17-find-ornek.js](17-find-ornek.js) | `find()` ve ok fonksiyonu (`=>`) |
 
 > Bütün örnekler aynı senaryo üzerinden ilerliyor: **ulaşım kartı ile geçiş** (bakiye, ücret, kartın aktif olup olmaması).
