@@ -2,7 +2,7 @@
 let kart = {
     isim: "ahmet",        // string
     kartId: "1028",       // string (numara ama hesaplama yapılmayacağı için metin)
-    bakiye: 85,           // number
+    bakiye: 99,           // number
     telefon: "234324324", // string
     aktif: true           // boolean
 }
@@ -11,7 +11,7 @@ let ucret = 99
 
 // Nokta (.) ile nesnenin özelliklerine erişilir: kart.isim, kart.bakiye
 console.log(kart.isim + " " + "in" + " " + "bakiyesi" + " " + " " + kart.bakiye + " " + "TL")
-console.log(kart.telefon + " " + "e aşt telefon numarasıdır")
+console.log(kart.telefon + " " + "e ait telefon numarasıdır")
 
 
 // Kart kontrolü: önce aktiflik, sonra bakiye kontrol edilir
