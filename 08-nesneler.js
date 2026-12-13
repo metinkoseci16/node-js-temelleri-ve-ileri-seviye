@@ -18,7 +18,7 @@ console.log(kart.telefon + " " + "e ait telefon numarasıdır")
 if (kart.aktif === false) {
     console.log("KART BULUNAMADI")
 } else if (kart.bakiye < ucret) {
-    console.log("YÜKLEME YAPINIZ") // 85 < 99 olduğu için bu yazdırılır
+    console.log("YÜKLEME YAPINIZ") // bakiye 99, ücret 99: 99 < 99 yanlış olduğu için burası atlanır, else çalışır
 
 } else {
     // Nesnenin özelliği de değişken gibi güncellenebilir
