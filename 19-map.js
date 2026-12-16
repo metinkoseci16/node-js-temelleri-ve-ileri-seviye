@@ -3,12 +3,12 @@
 //   Asıl dizi (kayitliKartlar) değişmez
 const kayitliKartlar = [
     { isim: "Metin", rfid_no: 8050, bakiye: 400 },
-    { isim: "Hakn", rfid_no: 3090, bakiye: 300 },
+    { isim: "Hakan", rfid_no: 3090, bakiye: 300 },
     { isim: "Veli", rfid_no: 8030, bakiye: 1100 },
     { isim: "Ali", rfid_no: 8040, bakiye: 400 },
 ]
 /*
-// Her karttan sadece ismi al -> [ 'Metin', 'Hakn', 'Veli', 'Ali' ]
+// Her karttan sadece ismi al -> [ 'Metin', 'Hakan', 'Veli', 'Ali' ]
 const isimler = kayitliKartlar.map(kart => kart.isim)
 console.log(isimler)
 
