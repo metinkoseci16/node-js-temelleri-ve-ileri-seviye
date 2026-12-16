@@ -31,5 +31,7 @@ node 01-merhaba.js
 | 15 | [15-dongu-ornek.js](15-dongu-ornek.js) | Dizi, nesne, fonksiyon ve döngüyü birlikte kullanma |
 | 16 | [16-find.js](16-find.js) | `find()` ile dizide eleman arama |
 | 17 | [17-find-ornek.js](17-find-ornek.js) | `find()` ve ok fonksiyonu (`=>`) |
+| 18 | [18-filter.js](18-filter.js) | `filter()` ile koşula uyan bütün elemanları ayırma, `find()` ile farkı |
+| 19 | [19-map.js](19-map.js) | `map()` ile her elemandan bir değer alma, `filter + map` birlikte |
 
 > Bütün örnekler aynı senaryo üzerinden ilerliyor: **ulaşım kartı ile geçiş** (bakiye, ücret, kartın aktif olup olmaması).
