@@ -26,6 +26,23 @@ const kucukKartlar = kucukMu.map(kart => kart.rfid_no)
 console.log(kucukKartlar)
 
 
+// Zincirleme (chaining): filter ve map alt alta yazılabilir
+//   filter yeni bir dizi verir, .map hemen o dizinin üstünde çalışır
+//   Satır başındaki nokta (.) "önceki satırın devamı" demektir
+//   Bölünen satırların sonuna ; konmaz, yoksa komut orada biter ve hata verir
+//   Tek satırda yazmakla veya ara değişkenle (kucukMu gibi) yazmakla aynı sonucu verir
+const mesajlar = kayitliKartlar
+    .filter(kart => kart.bakiye < 500) // 1) 500'den az olanları ayır (Veli elenir)
+    .map(kart => "Merhaba" + " " + kart.isim + ", bakiyeniz" + " " + kart.bakiye) // 2) her birine mesaj yap
+
+// -> [ 'Merhaba Metin, bakiyeniz 400', 'Merhaba Hakan, bakiyeniz 300', 'Merhaba Ali, bakiyeniz 400' ]
+console.log(mesajlar)
+
+// Dikkat: koşul map'in içine yazılırsa çalışmaz
+//   .map(kart => "Merhaba " + kart.isim + ", bakiyeniz" + kart.bakiye < 500)
+//   Önce + ile metin birleşir, sonra metin < 500 karşılaştırılır -> her kart için false
+//   map eleme yapmaz, 4 karttan hep 4 sonuç verir; elemeyi filter yapar
+
 // Özet:
 //   find         -> ilk uyanı bulur, tek kart verir
 //   filter       -> uyanların hepsini ayırır

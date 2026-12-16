@@ -32,6 +32,6 @@ node 01-merhaba.js
 | 16 | [16-find.js](16-find.js) | `find()` ile dizide eleman arama |
 | 17 | [17-find-ornek.js](17-find-ornek.js) | `find()` ve ok fonksiyonu (`=>`) |
 | 18 | [18-filter.js](18-filter.js) | `filter()` ile koşula uyan bütün elemanları ayırma, `find()` ile farkı |
-| 19 | [19-map.js](19-map.js) | `map()` ile her elemandan bir değer alma, `filter + map` birlikte |
+| 19 | [19-map.js](19-map.js) | `map()` ile her elemandan bir değer alma, `filter + map` birlikte, alt alta zincirleme |
 
 > Bütün örnekler aynı senaryo üzerinden ilerliyor: **ulaşım kartı ile geçiş** (bakiye, ücret, kartın aktif olup olmaması).
