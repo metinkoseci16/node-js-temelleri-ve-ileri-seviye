@@ -1,0 +1,23 @@
+{
+  "name": "gun1",
+  "version": "1.0.0",
+  "description": "Node.js'i sıfırdan öğrenirken yazdığım alıştırmalar. Her dosyada kodun yanında Türkçe açıklamalar var.",
+  "main": "01-merhaba.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/metinkoseci16/node-js-temelleri-ve-ileri-seviye.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/metinkoseci16/node-js-temelleri-ve-ileri-seviye/issues"
+  },
+  "homepage": "https://github.com/metinkoseci16/node-js-temelleri-ve-ileri-seviye#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
